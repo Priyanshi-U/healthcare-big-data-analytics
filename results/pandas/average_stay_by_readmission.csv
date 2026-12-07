@@ -1,0 +1,4 @@
+readmission_status,average_days
+Not readmitted,4.25
+Readmitted after 30 days,4.5
+Readmitted within 30 days,4.77

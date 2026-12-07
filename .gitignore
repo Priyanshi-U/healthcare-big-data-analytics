@@ -1,0 +1,29 @@
+# Python generated files
+__pycache__/
+*.py[cod]
+*.pyo
+
+# Virtual environments
+.venv/
+venv/
+env/
+
+# Streamlit local files
+.streamlit/secrets.toml
+
+# Operating-system files
+.DS_Store
+Thumbs.db
+
+# Local logs and temporary files
+*.log
+*.tmp
+*.bak
+
+# Hadoop and Spark local runtime directories
+logs/
+tmp/
+checkpoints/
+
+# The complete ZIP is a delivery package, not source code
+healthcare_big_data_project_final_gui.zip

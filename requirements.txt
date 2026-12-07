@@ -1,0 +1,6 @@
+pandas>=2.0
+matplotlib>=3.7
+seaborn>=0.12
+plotly>=5.0
+pyspark>=3.4
+streamlit>=1.25

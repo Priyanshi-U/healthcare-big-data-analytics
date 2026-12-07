@@ -1,0 +1,4 @@
+readmission_status,encounters
+Not readmitted,54861
+Readmitted after 30 days,35545
+Readmitted within 30 days,11357
